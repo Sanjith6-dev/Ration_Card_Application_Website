@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login Page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .login-wrapper {
+            max-width: 720px;
+            margin: 80px auto;
+            padding: 20px;
+        }
+
+        .citizen-head {
+            font-family: Inter;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 32px;
+            line-height: 35px;
+            letter-spacing: 0px;
+            text-align: center;
+            color: #0D141C;
+        }
+
+        .form-control {
+            height: 56px;
+            border-radius: 10px;
+            font-family: Inter;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 16px;
+            color: #4D7399;
+            line-height: 24px;
+            letter-spacing: 0px;
+            background-color: #F7FAFC;
+            border: 1px solid #cfd8e3;
+            cursor: pointer;
+        }
+
+        .form-label {
+            font-family: Inter;
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 20px;
+            color: #0D141C;
+            line-height: 24px;
+            letter-spacing: 0px;
+        }
+
+        .login-btn {
+            background-color: #373C7D;
+            color: white;
+            height: 56px;
+            border-radius: 10px;
+            font-family: Inter;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+            letter-spacing: 0px;
+        }
+
+        .login-btn:hover {
+            background-color: #373C7D;
+            color: white;
+        }
+
+        .link-text {
+            color: #4D7399;
+            text-decoration: none;
+            font-family: Inter;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 20px;
+        }
+
+        .link-span {
+            color: #4D7399;
+            text-decoration: none;
+            font-family: Inter;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 20px;
+        }
+
+        @media (max-width: 576px) {
+            .login-wrapper {
+                margin: 40px 15px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- 3.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+
+            <!-- Logo + Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <img src="images/logo.png" alt="Logo" class="me-2">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="login-btn text-center" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 3.2 LOGIN SECTION -->
+    <section class="login-section">
+        <div class="container login-wrapper text-center">
+            <h1 class="citizen-head mb-5">Citizen Login</h1>
+
+            <div class="text-start mb-3">
+                <label class="form-label fw-semibold">Mobile Number/User ID</label>
+                <input type="text" id="userid" class="form-control" placeholder="Enter your mobile number or user ID">
+            </div>
+
+            <div class="text-start mb-2">
+                <label class="form-label fw-semibold">Password/OTP</label>
+                <input type="password" id="password" class="form-control" placeholder="Enter your password or OTP">
+            </div>
+
+            <div class="text-end mb-4">
+                <a href="#" class="link-text">Forgot password?</a>
+            </div>
+
+            <div class="d-grid mb-4">
+                <a href="dashboard.html" class="btn login-btn">Login</a>
+            </div>
+
+            <div>
+                <span class="me-2 link-span">New user?</span>
+                <a href="register.html" class="link-text">Register</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.3 FOOTER-->
+    <footer class="custom-footer">
+        <div class="container">
+
+            <!-- Top Links Row -->
+            <div class="row text-center footer-links">
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center copyright-text">
+                    © 2024 Ration Card Services. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Auto typing script -->
+    <script>
+        function autoType(element, text, speed = 50) {
+            let i = 0;
+            element.value = "";
+            const typing = setInterval(() => {
+                if (i < text.length) {
+                    element.value += text.charAt(i);
+                    i++;
+                } else {
+                    clearInterval(typing);
+                }
+            }, speed);
+        }
+
+        const userInput = document.getElementById("userid");
+        const passInput = document.getElementById("password");
+
+        let userTyped = false;
+        let passTyped = false;
+
+        userInput.addEventListener("focus", () => {
+            if (!userTyped) {
+                autoType(userInput, "9063452587");
+                userTyped = true;
+            }
+        });
+
+        passInput.addEventListener("focus", () => {
+            if (!passTyped) {
+                autoType(passInput, "232345");
+                passTyped = true;
+            }
+        });
+    </script>
+
+
+</body>
+
+</html>

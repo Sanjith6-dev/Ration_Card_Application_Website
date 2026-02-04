@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Upload File Page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .form-wrapper {
+            max-width: 950px;
+            margin: 0;
+            padding: 10px 0px;
+        }
+
+        family-head {
+            font-family: Inter;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 32px;
+            line-height: 35px;
+            letter-spacing: 0px;
+            margin-bottom: 35px;
+            color: #0D141C;
+        }
+
+        .family-para {
+            font-family: Inter;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 20px;
+            color: #4D7399;
+            line-height: 21px;
+            letter-spacing: 0px;
+        }
+
+        .family-subhead {
+            font-family: Inter;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+            line-height: 23px;
+            letter-spacing: 0px;
+            color: #0D141C;
+        }
+
+        label {
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-control,
+        .form-select {
+            height: 56px;
+            border-radius: 8px;
+            font-size: 16px;
+            padding-left: 16px;
+            border: 1px solid #d9e2ec;
+            cursor: pointer;
+            background-color: #F7FAFC;
+        }
+
+        .btn-next {
+            background-color: #373C7D;
+            color: #fff;
+            padding: 10px 40px;
+            border-radius: 8px;
+            float: right;
+            margin-top: 10px;
+        }
+
+        .btn-next:hover {
+            background-color: #373C7D;
+            color: #fff;
+        }
+
+        .btn-previous {
+            background-color: #E8EDF2;
+            color: #0D141C;
+            padding: 10px 40px;
+            border-radius: 8px;
+            margin-top: 10px;
+            box-shadow: 0px 4px 4px 0px #00000040;
+        }
+
+        .btn-previous:hover {
+            background-color: #E8EDF2;
+            color: #0D141C;
+        }
+
+        .page-title {
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #6c757d;
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .doc-card {
+            border-radius: 10px;
+            border: 1px solid #e0e0e0;
+            padding: 18px 20px;
+            margin-bottom: 18px;
+            background: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .doc-icon {
+            width: 42px;
+            height: 42px;
+            background: #eef2f7;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #5f6c7b;
+        }
+
+        .doc-title {
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .doc-subtitle {
+            color: #4a7bb7;
+            font-size: 14px;
+        }
+
+        .upload-btn {
+            border-radius: 10px;
+            padding: 6px 18px;
+            font-weight: 500;
+            background: #f1f3f5;
+            border: none;
+            box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+        }
+
+        .upload-btn:hover {
+            background: #e2e6ea;
+        }
+
+        .bottom-bar {
+            margin-top: 40px;
+        }
+
+        .btn-prev {
+            background: #E8EDF2;
+            border-radius: 12px;
+            padding: 10px 22px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            border: none;
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        .btn-submit {
+            background: #2f3e8f;
+            color: #fff;
+            border-radius: 12px;
+            padding: 12px 28px;
+            font-weight: 600;
+            border: none;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            text-decoration: none;
+        }
+
+        .btn-submit:hover {
+            background: #24327a;
+        }
+
+        @media (max-width: 576px) {
+            .doc-card {
+                padding: 15px;
+            }
+
+            .btn-submit {
+                width: 100%;
+                margin-top: 10px;
+            }
+
+            .btn-prev {
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- 8.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+
+            <!-- Logo + Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <img src="images/logo.png" alt="Logo" class="me-2">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="login-btn text-center" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 8.2 APPLICATION STEPS -->
+    <section class="application-steps">
+        <div class="container steps-section">
+
+            <!-- Lines -->
+            <div class="steps-line-bg"></div>
+            <div class="steps-line-progress3"></div>
+
+            <!-- Steps -->
+            <div class="steps-container">
+                <div class="step-circle">1</div>
+                <div class="step-circle">2</div>
+                <div class="step-circle">3</div>
+                <div class="step-circle">4</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 8.3 UPLOAD FILE-->
+    <section class="upload file">
+        <div class="container py-5">
+
+            <!-- Header -->
+            <h2 class="page-title">Upload Documents</h2>
+            <p class="subtitle">
+                Please upload the following documents to complete your application. Ensure all documents are clear and
+                legible.
+            </p>
+
+            <!-- Section Title -->
+            <h5 class="section-title">Required Documents</h5>
+
+            <!-- Document Item -->
+            <div class="doc-card d-flex align-items-center justify-content-between flex-wrap">
+                <div class="d-flex align-items-start gap-3">
+                    <div class="doc-icon">📄</div>
+                    <div>
+                        <div class="doc-title">Aadhaar Card</div>
+                        <div class="doc-subtitle">Upload a clear copy of your Aadhaar card.</div>
+                    </div>
+                </div>
+                <button class="upload-btn mt-3 mt-sm-0">Upload</button>
+            </div>
+
+            <!-- Document Item -->
+            <div class="doc-card d-flex align-items-center justify-content-between flex-wrap">
+                <div class="d-flex align-items-start gap-3">
+                    <div class="doc-icon">📄</div>
+                    <div>
+                        <div class="doc-title">Address Proof</div>
+                        <div class="doc-subtitle">Upload any document as proof of your current address.</div>
+                    </div>
+                </div>
+                <button class="upload-btn mt-3 mt-sm-0">Upload</button>
+            </div>
+
+            <!-- Document Item -->
+            <div class="doc-card d-flex align-items-center justify-content-between flex-wrap">
+                <div class="d-flex align-items-start gap-3">
+                    <div class="doc-icon">📄</div>
+                    <div>
+                        <div class="doc-title">Income Certificate</div>
+                        <div class="doc-subtitle">Upload your income certificate issued by the relevant authority.</div>
+                    </div>
+                </div>
+                <button class="upload-btn mt-3 mt-sm-0">Upload</button>
+            </div>
+
+            <!-- Document Item -->
+            <div class="doc-card d-flex align-items-center justify-content-between flex-wrap">
+                <div class="d-flex align-items-start gap-3">
+                    <div class="doc-icon">📄</div>
+                    <div>
+                        <div class="doc-title">Passport Photo</div>
+                        <div class="doc-subtitle">Upload a recent passport-sized photograph.</div>
+                    </div>
+                </div>
+                <button class="upload-btn mt-3 mt-sm-0">Upload</button>
+            </div>
+
+            <!-- Document Item -->
+            <div class="doc-card d-flex align-items-center justify-content-between flex-wrap">
+                <div class="d-flex align-items-start gap-3">
+                    <div class="doc-icon">📄</div>
+                    <div>
+                        <div class="doc-title">Marriage Certificate</div>
+                        <div class="doc-subtitle">Upload your marriage certificate.</div>
+                    </div>
+                </div>
+                <button class="upload-btn mt-3 mt-sm-0">Upload</button>
+            </div>
+
+            <!-- Bottom Buttons -->
+            <div class="bottom-bar d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                <a href="family_details.html" class="btn-prev mb-3 mb-sm-0">Previous</a>
+                <a href="review.html" class="btn-submit">Submit Application</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 8.4 FOOTER-->
+    <footer class="custom-footer">
+        <div class="container">
+
+            <!-- Top Links Row -->
+            <div class="row text-center footer-links">
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center copyright-text">
+                    © 2024 Ration Card Services. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

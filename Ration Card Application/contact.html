@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- 16.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+
+            <!-- Logo + Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <img src="images/logo.png" alt="Logo" class="me-2">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="login-btn text-center" href="#">Login</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 16.2 HELP-SECTION -->
+    <section class="help-section py-5">
+        <div class="container py-5">
+
+            <!-- Header -->
+            <h2 class="fw-bold">Help & Contact</h2>
+            <p class="text-primary mb-5">
+                Find answers to common questions or get in touch with our support team.
+            </p>
+
+            <!-- FAQ Section -->
+            <h5 class="fw-bold mb-3">Frequently Asked Questions</h5>
+
+            <div class="accordion mb-5" id="faqAccordion">
+
+                <div class="accordion-item faq-card mb-3">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+                            How do I apply for a ration card?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            You can apply online through the official state portal or visit the nearest ration office.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-card mb-3">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+                            What documents are required for application?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Aadhaar card, address proof, income certificate, and passport-size photo.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-card">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+                            How can I track my application status?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Use the application number on the official portal to track your status.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Contact Information -->
+            <h5 class="fw-bold mb-3">Contact Information</h5>
+
+            <div class="contact-card">
+
+                <div class="row align-items-center mb-4">
+                    <div class="col-auto">
+                        <div class="icon-box">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <h6 class="mb-1 fw-bold">Helpline Number</h6>
+                        <small class="text-primary">Available Monday to Friday, 9 AM to 6 PM</small>
+                    </div>
+                    <div class="col-md-auto fw-semibold">
+                        +91-123-456-7890
+                    </div>
+                </div>
+
+                <div class="row align-items-center mb-4">
+                    <div class="col-auto">
+                        <div class="icon-box">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <h6 class="mb-1 fw-bold">Email Support</h6>
+                        <small class="text-primary">Response within 2 business days</small>
+                    </div>
+                    <div class="col-md-auto fw-semibold">
+                        support@rationcard.gov.in
+                    </div>
+                </div>
+
+                <div class="row align-items-center">
+                    <div class="col-auto">
+                        <div class="icon-box">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <h6 class="mb-1 fw-bold">Office Address</h6>
+                        <small class="text-primary">Visit during office hours</small>
+                    </div>
+                    <div class="col-md-auto fw-semibold">
+                        Ration Card Department, Government Building, New Delhi, India
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 16.3 FOOTER-->
+    <footer class="custom-footer">
+        <div class="container">
+
+            <!-- Top Links Row -->
+            <div class="row text-center footer-links">
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center copyright-text">
+                    © 2024 Ration Card Services. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

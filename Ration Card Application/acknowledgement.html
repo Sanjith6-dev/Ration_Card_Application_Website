@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Acknowledgement Page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- 10.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+
+            <!-- Logo + Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <img src="images/logo.png" alt="Logo" class="me-2">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="login-btn text-center" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 10.2 ACKNOWLEDGEMENT SECTION -->
+    <section class="acknowledgement-section">
+        <div class="container py-5">
+
+            <!-- Page Heading -->
+            <h2 class="page-title mb-5">Acknowledgement</h2>
+
+            <!-- Success Section -->
+            <div class="text-center mb-5">
+                <h3 class="success-title">Application Submitted Successfully</h3>
+                <p class="text-muted">Your ration card application has been received successfully.</p>
+            </div>
+
+            <!-- Details + Image Row -->
+            <div class="row align-items-center mb-5">
+
+                <!-- Application Details -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h4 class="fw-bold mb-4">Application Details</h4>
+
+                    <p class="details-label">Application Number: RC2025XXXX</p>
+                    <p class="details-label">Applicant Name: Sarah Johnson</p>
+                    <p class="details-label">Application Type: New Ration Card</p>
+                    <p class="details-label">Submission Date: 15/07/2024</p>
+                    <p class="details-label">Current Status: Under Verification</p>
+                </div>
+
+                <!-- Illustration -->
+                <div class="col-lg-6 text-center">
+                    <img src="images/submit.png" alt="Application Illustration" class="illustration shadow">
+                </div>
+            </div>
+
+            <!-- Next Steps -->
+            <div class="mb-4">
+                <h4 class="fw-bold mb-3">Next Steps</h4>
+                <ul class="list-unstyled next-steps">
+                    <li>☐ Your application will be verified by the concerned authority.</li>
+                    <li>☐ Field verification may be conducted if required.</li>
+                    <li>☐ You will be notified once the status is updated.</li>
+                </ul>
+            </div>
+
+            <p class="text-muted mb-4">Please keep your Application Number for future reference.</p>
+
+            <!-- Buttons -->
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                <button class="btn btn-primary-custom px-4 py-2 text-white">View Application Status</button>
+                <a href="submitted.html" class="btn btn-secondary-custom px-4 py-2 text-white">Download Acknowledgment (PDF)</a>
+                <a href="home.html" class="fw-semibold text-dark text-decoration-none">Go to Home</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 10.3 FOOTER-->
+    <footer class="custom-footer">
+        <div class="container">
+
+            <!-- Top Links Row -->
+            <div class="row text-center footer-links">
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center copyright-text">
+                    © 2024 Ration Card Services. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

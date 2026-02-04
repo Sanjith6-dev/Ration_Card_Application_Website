@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Application Steps Page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .form-wrapper {
+            max-width: 950px;
+            margin: 50px auto;
+            padding: 10px 30px 60px;
+        }
+
+        applicant-head {
+            font-family: Inter;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 32px;
+            line-height: 35px;
+            letter-spacing: 0px;
+            margin-bottom: 35px;
+            color: #0D141C;
+        }
+
+        label {
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-control,
+        .form-select {
+            height: 56px;
+            border-radius: 8px;
+            font-size: 16px;
+            padding-left: 16px;
+            border: 1px solid #d9e2ec;
+            cursor: pointer;
+            background-color: #F7FAFC;
+        }
+
+        .btn-next {
+            background-color: #373C7D;
+            color: #fff;
+            padding: 10px 40px;
+            border-radius: 8px;
+            float: right;
+            margin-top: 10px;
+        }
+
+        .btn-next:hover {
+            background-color: #373C7D;
+            color:#fff;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- 5.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+
+            <!-- Logo + Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <img src="images/logo.png" alt="Logo" class="me-2">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="login-btn text-center" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 5.2 APPLICATION STEPS -->
+    <section class="application-steps">
+        <div class="container steps-section">
+
+            <!-- Lines -->
+            <div class="steps-line-bg"></div>
+            <div class="steps-line-progress"></div>
+
+            <!-- Steps -->
+            <div class="steps-container">
+                <div class="step-circle">1</div>
+                <div class="step-circle">2</div>
+                <div class="step-circle">3</div>
+                <div class="step-circle">4</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 5.3 APPLICATION FORM-->
+    <section class="application-form">
+        <div class="container">
+            <h1 class="applicant-head">Applicant Details</h1>
+            <div class="container form-wrapper">
+                <form>
+                    <!-- Name -->
+                    <div class="mb-4">
+                        <label>Name</label>
+                        <input type="text" id="name" class="form-control auto-fill" placeholder="Enter your full name">
+                    </div>
+
+                    <!-- Gender Dropdown -->
+                    <div class="mb-4">
+                        <label>Gender</label>
+                        <select id="gender" class="form-select auto-fill">
+                            <option value="" selected disabled>Select gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                        </select>
+                    </div>
+
+                    <!-- Date of Birth -->
+                    <div class="mb-4">
+                        <label>Date of Birth</label>
+                        <input type="text" id="dob" class="form-control auto-fill" placeholder="DD/MM/YYYY">
+                    </div>
+
+                    <!-- Aadhaar Number -->
+                    <div class="mb-4">
+                        <label>Aadhaar Number</label>
+                        <input type="text" id="aadhaar" maxlength="12" class="form-control auto-fill"
+                            placeholder="Enter your 12-digit Aadhaar number">
+                    </div>
+
+                    <!-- Mobile Number -->
+                    <div class="mb-4">
+                        <label>Mobile Number</label>
+                        <input type="tel" id="mobile" maxlength="10" class="form-control auto-fill"
+                            placeholder="Enter your 10-digit mobile number">
+                    </div>
+
+                    <a href="address_steps.html" class="btn btn-next">Next</a>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Auto-fill demo values on focus (only if empty)
+        document.getElementById("name").addEventListener("focus", function () {
+            if (this.value === "") this.value = "Priya Sharma";
+        });
+
+        document.getElementById("gender").addEventListener("focus", function () {
+            if (this.value === "") this.value = "Female";
+        });
+
+        document.getElementById("dob").addEventListener("focus", function () {
+            if (this.value === "") this.value = "26-06-1997";
+        });
+
+        document.getElementById("aadhaar").addEventListener("focus", function () {
+            if (this.value === "") this.value = "6363  8545  6954";
+        });
+
+        document.getElementById("mobile").addEventListener("focus", function () {
+            if (this.value === "") this.value = "9361485675";
+        });
+    </script>
+
+    <!-- 5.4 FOOTER-->
+    <footer class="custom-footer">
+        <div class="container">
+
+            <!-- Top Links Row -->
+            <div class="row text-center footer-links">
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center copyright-text">
+                    © 2024 Ration Card Services. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

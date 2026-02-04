@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Edit Application Page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .form-wrapper {
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+
+        .form-title {
+            font-weight: 700;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .form-label {
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-control {
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 15px;
+        }
+
+        .btn-primary {
+            background-color: #2d3e91;
+            border: none;
+            padding: 12px 28px;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+
+        .btn-primary:hover {
+            background-color: #243374;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- 15.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+
+            <!-- Logo + Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="home.html">
+                <img src="images/logo.png" alt="Logo" class="me-2">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="login-btn text-center" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 15.2 EDIT APPLICATION -->
+    <section class="edit-application">
+        <div class="container form-wrapper">
+            <div class="form-title">Edit Application</div>
+
+            <form>
+                <div class="mb-4">
+                    <label class="form-label">Application Number</label>
+                    <input type="text" class="form-control" value="UCS200605789564">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Applicant Name</label>
+                    <input type="text" class="form-control" value="Priya Sharma">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Date of Birth</label>
+                    <input type="text" class="form-control" value="26-06-1997">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Gender</label>
+                    <input type="text" class="form-control" value="Female">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Address</label>
+                    <input type="text" class="form-control"
+                        value="1/205, middlestreet, masarpatti, masarpatti(po), ettayapuram(tk), thoothugudi(dist), pincode-626202">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Aadhar Number</label>
+                    <input type="text" class="form-control" value="6363 5686 9568">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Mobile Number</label>
+                    <input type="text" class="form-control" value="3662598679">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" value="priyasharma123@gmail.com">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Family Members</label>
+                    <input type="number" class="form-control" value="4">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Income</label>
+                    <input type="number" class="form-control" value="170000">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Occupation</label>
+                    <input type="text" class="form-control" value="coolie">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Category</label>
+                    <input type="text" class="form-control" placeholder="Enter category">
+                </div>
+
+                <div class="mb-5">
+                    <label class="form-label">Documents</label>
+                    <input type="file" class="form-control">
+                </div>
+
+                <div class="text-end">
+                    <button type="submit" class="btn btn-primary">Resubmit Application</button>
+                </div>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- 15.3 FOOTER-->
+    <footer class="custom-footer">
+        <div class="container">
+
+            <!-- Top Links Row -->
+            <div class="row text-center footer-links">
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center copyright-text">
+                    © 2024 Ration Card Services. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>
